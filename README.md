@@ -9,7 +9,7 @@
 ## Фронтенд-разработчик: JavaScript, TypeScript, React
 
 ### Технологии и инструменты:
-*   **Языки программирования:** JavaScript, TypeScript
+*   **Языки программирования:** JavaScript (ES6+), TypeScript
 *   **Технологии вёрстки:** HTML5, CSS3
 *   **Фреймворки и библиотеки:** React, React Router, Redux / Redux Toolkit, Storybook
 *   **Инструменты разработки:** Git, Vite
